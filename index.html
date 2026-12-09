@@ -1,0 +1,420 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Aisha ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at center, #48172f, #190b1c 75%);
+    color: white;
+    font-family: Georgia, serif;
+    overflow-x: hidden;
+}
+
+#hearts {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.heart {
+    position: absolute;
+    bottom: -50px;
+    color: #ff77b7;
+    text-shadow: 0 0 10px #ff4fa5, 0 0 30px #ff4fa5;
+    animation: floatUp linear infinite;
+    opacity: 0;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0);
+        opacity: 0;
+    }
+    15% { opacity: .8; }
+    85% { opacity: .6; }
+    100% {
+        transform: translateY(-110vh) rotate(40deg);
+        opacity: 0;
+    }
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: clamp(45px, 8vw, 75px);
+    color: #ffb5d6;
+    text-shadow: 0 0 25px #ff4fa5;
+    margin: 20px;
+}
+
+p {
+    line-height: 1.8;
+}
+
+.subtitle {
+    color: #f8c8dc;
+    font-size: 18px;
+}
+
+.card {
+    width: min(450px, 95%);
+    padding: 35px;
+    margin-top: 30px;
+    border: 1px solid #ff80b755;
+    border-radius: 25px;
+    background: #ffffff0c;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 45px #ff4fa522;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #ff77b7;
+    background: #241020;
+    color: white;
+    margin-top: 15px;
+    text-align: center;
+    font-size: 16px;
+}
+
+button {
+    padding: 14px 30px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #ffb0d1, #ff5ca5);
+    color: #40152d;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 25px #ff5ca5;
+}
+
+#error {
+    color: #ff9ac7;
+    margin-top: 12px;
+}
+
+#lovePage {
+    display: none;
+    width: 100%;
+    max-width: 850px;
+    margin: auto;
+}
+
+.letter {
+    text-align: left;
+    padding: 35px;
+    margin: 35px 0;
+    border: 1px solid #ff77b755;
+    border-radius: 22px;
+    background: #ffffff0c;
+    backdrop-filter: blur(12px);
+    color: #ffe4f0;
+    font-size: 17px;
+    line-height: 2;
+    box-shadow: 0 0 40px #ff4fa522;
+}
+
+.letter h2 {
+    text-align: center;
+    color: #ffb5d6;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.signature {
+    text-align: right;
+    color: #ff9bc7;
+    font-size: 22px;
+    margin-top: 25px;
+}
+
+.timeline {
+    margin: 50px auto;
+    max-width: 650px;
+    text-align: left;
+}
+
+.timeline h2 {
+    text-align: center;
+    color: #ffb5d6;
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.event {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 35px;
+    align-items: flex-start;
+}
+
+.day {
+    min-width: 65px;
+    height: 65px;
+    border: 1px solid #ff80b7;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffb5d6;
+    background: #ff77b71c;
+    box-shadow: 0 0 20px #ff4fa533;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+}
+
+.event h3 {
+    color: #ff9bc7;
+    font-size: 22px;
+    margin-bottom: 10px;
+    font-weight: normal;
+}
+
+.event p {
+    color: #f6d5e3;
+}
+
+.final {
+    color: #ffb5d6;
+    font-size: 23px;
+    margin: 40px 0;
+}
+
+@media(max-width: 550px) {
+    .letter { padding: 22px; font-size: 16px; }
+    .event { gap: 15px; }
+}
+</style>
+</head>
+
+<body>
+
+<div id="hearts"></div>
+
+<!-- PASSWORD SCREEN -->
+
+<section class="container" id="entrance">
+
+    <p class="subtitle">A LITTLE UNIVERSE MADE JUST FOR YOU</p>
+
+    <h1>For Aisha ❤️</h1>
+
+    <p class="subtitle">
+        because some people deserve more than just words
+    </p>
+
+    <div class="card">
+
+        <p style="color:#ffc6df">
+            enter our little secret to unlock my heart
+        </p>
+
+        <input
+            type="password"
+            id="password"
+            placeholder="our secret password..."
+        >
+
+        <button onclick="enterWebsite()">
+            CLICK TO ENTER ♡
+        </button>
+
+        <p id="error"></p>
+
+    </div>
+
+    <p style="margin-top:30px;color:#d99ab9">
+        made with love, only for you
+    </p>
+
+</section>
+
+
+<!-- LOVE LETTER SCREEN -->
+
+<section class="container" id="lovePage">
+
+    <p class="subtitle">YOU ARE MY FAVOURITE PERSON</p>
+
+    <h1>My Aisha ❤️</h1>
+
+    <div class="letter">
+
+        <h2>a letter for you ♡</h2>
+
+        aisha i dont think you understand how much you mean to me and how easily you can make my whole day better i love the way you make me smile and how talking to you can turn an ordinary moment into something i want to remember forever i keep thinking about how lucky i am that our paths crossed and how four days became the beginning of something so special i love your laugh your energy your personality and all the little things that make you who you are you are someone i look forward to hearing from and someone who stays on my mind even when we arent talking i dont need every day to be perfect i just want us to keep choosing each other keep making memories and keep finding reasons to smile together i want to be there for your good days and your difficult ones and remind you that you never have to wonder whether you matter to me because you do more than you could ever imagine i love you aisha and if i had to start our story all over again i would still hope to find you
+
+        <div class="signature">
+            always yours ❤️
+        </div>
+
+    </div>
+
+
+    <!-- TIMELINE -->
+
+    <div class="timeline">
+
+        <h2>our little love story ♡</h2>
+
+        <div class="event">
+            <div class="day">DAY 01</div>
+            <div>
+                <h3>the day you fell for me</h3>
+                <p>
+                    the first day you started falling for me
+                    without knowing you were starting something
+                    that would become so special
+                </p>
+            </div>
+        </div>
+
+        <div class="event">
+            <div class="day">DAY 02</div>
+            <div>
+                <h3>the day i fell for you</h3>
+                <p>
+                    the second day was my turn and somewhere
+                    along the way i realised you were becoming
+                    someone i never wanted to lose
+                </p>
+            </div>
+        </div>
+
+        <div class="event">
+            <div class="day">DAY 03</div>
+            <div>
+                <h3>our first snaps</h3>
+                <p>
+                    the third day we traded snaps and started
+                    getting closer one little moment at a time
+                </p>
+            </div>
+        </div>
+
+        <div class="event">
+            <div class="day">DAY 04</div>
+            <div>
+                <h3>the day we became us</h3>
+                <p>
+                    the fourth day we started dating and
+                    officially began my favourite story
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="final">
+        and this is only the beginning of us ❤️
+    </div>
+
+</section>
+
+
+<script>
+
+// CHANGE YOUR PASSWORD HERE
+
+const SECRET_PASSWORD = "aisha";
+
+// FLOATING HEARTS
+
+const heartContainer = document.getElementById("hearts");
+
+const symbols = ["♥", "♡", "ღ"];
+
+for (let i = 0; i < 40; i++) {
+
+    const heart = document.createElement("span");
+
+    heart.className = "heart";
+
+    heart.innerHTML =
+        symbols[Math.floor(Math.random() * symbols.length)];
+
+    heart.style.left = Math.random() * 100 + "%";
+
+    heart.style.fontSize =
+        (15 + Math.random() * 25) + "px";
+
+    heart.style.animationDuration =
+        (9 + Math.random() * 14) + "s";
+
+    heart.style.animationDelay =
+        (-Math.random() * 20) + "s";
+
+    heartContainer.appendChild(heart);
+}
+
+
+// PASSWORD FUNCTION
+
+function enterWebsite() {
+
+    const enteredPassword =
+        document.getElementById("password").value;
+
+    if (enteredPassword === SECRET_PASSWORD) {
+
+        document.getElementById("entrance").style.display = "none";
+
+        document.getElementById("lovePage").style.display = "flex";
+
+        window.scrollTo(0, 0);
+
+    } else {
+
+        document.getElementById("error").innerText =
+            "wrong password my love try again ♡";
+
+    }
+}
+
+
+// ENTER KEY SUPPORT
+
+document.getElementById("password")
+.addEventListener("keydown", function(event) {
+
+    if (event.key === "Enter") {
+        enterWebsite();
+    }
+
+});
+
+</script>
+
+</body>
+</html>
